@@ -1,0 +1,106 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="taxifleet-collab-v2">
+    <mxGraphModel dx="1787" dy="1064" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" value="Diagrama de colaborare – Tura și decontul săptămânal" vertex="1">
+          <mxGeometry height="26" width="520" x="740" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="o_sofer" parent="1" style="html=1;whiteSpace=wrap;fontStyle=4;fontSize=14;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1;fontColor=#000000;" value="sofer: Sofer" vertex="1">
+          <mxGeometry height="50" width="130" x="40" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="o_app" parent="1" style="html=1;whiteSpace=wrap;fontStyle=4;fontSize=14;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1;fontColor=#000000;" value="app: Aplicatie" vertex="1">
+          <mxGeometry height="50" width="150" x="500" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="o_mgr" parent="1" style="html=1;whiteSpace=wrap;fontStyle=4;fontSize=14;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1;fontColor=#000000;" value="manager: TuraManager" vertex="1">
+          <mxGeometry height="50" width="210" x="1040" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="o_admin" parent="1" style="html=1;whiteSpace=wrap;fontStyle=4;fontSize=14;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1;fontColor=#000000;" value="admin: Administrator" vertex="1">
+          <mxGeometry height="50" width="210" x="470" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="o_db" parent="1" style="html=1;whiteSpace=wrap;fontStyle=4;fontSize=14;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1;fontColor=#000000;" value="db: BazaDeDate" vertex="1">
+          <mxGeometry height="50" width="130" x="1080" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="o_srv" parent="1" style="html=1;whiteSpace=wrap;fontStyle=4;fontSize=14;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1;fontColor=#000000;" value="serviciu: ServiciuDecont" vertex="1">
+          <mxGeometry height="50" width="230" x="1560" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="lk1" edge="1" parent="1" source="o_sofer" style="endArrow=none;strokeColor=#181818;strokeWidth=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="o_app" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lk2" edge="1" parent="1" source="o_admin" style="endArrow=none;strokeColor=#181818;strokeWidth=1;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="o_app" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lk3" edge="1" parent="1" source="o_app" style="endArrow=none;strokeColor=#181818;strokeWidth=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="o_mgr" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lk4" edge="1" parent="1" source="o_mgr" style="endArrow=none;strokeColor=#181818;strokeWidth=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="o_db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lk5" edge="1" parent="1" source="o_srv" style="endArrow=none;strokeColor=#181818;strokeWidth=1;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="o_db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g1" parent="1" style="text;html=1;align=center;verticalAlign=bottom;whiteSpace=wrap;fontSize=12;fontColor=#000000;spacing=0;" value="1: deschideTura(vehiculId)&lt;br&gt;6: emiteBon(suma, metodaPlata)&lt;br&gt;10: inchideTura(kmSosire, totalDeclarat)" vertex="1">
+          <mxGeometry height="48" width="370" x="150" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" edge="1" parent="1" style="shape=flexArrow;html=1;fillColor=#FFFFFF;strokeColor=#181818;strokeWidth=0.8;width=5;endWidth=13;endSize=5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="340" as="sourcePoint" />
+            <mxPoint x="365" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g3" parent="1" style="text;html=1;align=center;verticalAlign=bottom;whiteSpace=wrap;fontSize=12;fontColor=#000000;spacing=0;" value="2: deschideTura(soferId, vehiculId)&lt;br&gt;7: emiteBon(turaId, suma, metodaPlata)&lt;br&gt;11: inchideTura(turaId, kmSosire, totalDeclarat)&lt;br&gt;17: verificaTura(turaId, adminId)&lt;br&gt;22: verificaDecont(decontId, adminId)&lt;br&gt;25: inregistreazaPlata(decontId, adminId)" vertex="1">
+          <mxGeometry height="96" width="370" x="660" y="229" as="geometry" />
+        </mxCell>
+        <mxCell id="g4" edge="1" parent="1" style="shape=flexArrow;html=1;fillColor=#FFFFFF;strokeColor=#181818;strokeWidth=0.8;width=5;endWidth=13;endSize=5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="815" y="340" as="sourcePoint" />
+            <mxPoint x="875" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g5" parent="1" style="text;html=1;align=center;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontColor=#000000;spacing=0;" value="5: turaDeschisa(turaId)&lt;br&gt;15: turaInchisa(stareReconciliere)" vertex="1">
+          <mxGeometry height="32" width="370" x="660" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="g6" edge="1" parent="1" style="shape=flexArrow;html=1;fillColor=#FFFFFF;strokeColor=#181818;strokeWidth=0.8;width=5;endWidth=13;endSize=5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="875" y="370" as="sourcePoint" />
+            <mxPoint x="815" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g7" parent="1" style="text;html=1;align=center;verticalAlign=bottom;whiteSpace=wrap;fontSize=12;fontColor=#000000;spacing=0;" value="19: preiaTureBonuriAjustari(soferId, săptămâna)&lt;br&gt;20: insereazaDecont(stare: Generat)" vertex="1">
+          <mxGeometry height="32" width="370" x="1200" y="723" as="geometry" />
+        </mxCell>
+        <mxCell id="g8" edge="1" parent="1" style="shape=flexArrow;html=1;fillColor=#FFFFFF;strokeColor=#181818;strokeWidth=0.8;width=5;endWidth=13;endSize=5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1415" y="770" as="sourcePoint" />
+            <mxPoint x="1355" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g9" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#000000;spacing=0;" value="16: verificaTura(turaId)&lt;br&gt;21: verificaDecont(decontId)&lt;br&gt;24: inregistreazaPlata(decontId)" vertex="1">
+          <mxGeometry height="48" width="350" x="601" y="516" as="geometry" />
+        </mxCell>
+        <mxCell id="g10" edge="1" parent="1" style="shape=flexArrow;html=1;fillColor=#FFFFFF;strokeColor=#181818;strokeWidth=0.8;width=5;endWidth=13;endSize=5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="589" y="570" as="sourcePoint" />
+            <mxPoint x="589" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g11" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#000000;spacing=0;" value="3: verificaDocumenteObligatorii(soferId, vehiculId) [RB2]&lt;br&gt;4: insereazaTura(Deschisă, kmPlecare, dataOraBlocare)&lt;br&gt;8: citestePredictie(ziSaptamana, ora)&lt;br&gt;9: insereazaBon(suma, multiplicator, sumaSurge)&lt;br&gt;12: sumaBonuri(turaId)&lt;br&gt;13: actualizeazaTura(Închisă, stareReconciliere)&lt;br&gt;14: genereazaAlerta(DIFERENTA_INCASARI) [diferență ≠ 0]&lt;br&gt;18: actualizeazaTura(Verificată, dataVerificare)&lt;br&gt;23: actualizeazaDecont(Verificat)&lt;br&gt;26: actualizeazaDecont(Achitat, dataPlata)" vertex="1">
+          <mxGeometry height="160" width="350" x="1171" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="g12" edge="1" parent="1" style="shape=flexArrow;html=1;fillColor=#FFFFFF;strokeColor=#181818;strokeWidth=0.8;width=5;endWidth=13;endSize=5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1159" y="540" as="sourcePoint" />
+            <mxPoint x="1159" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_srv" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;verticalAlign=top;align=left;spacingLeft=6;spacingRight=4;fillColor=#FFF2CC;strokeColor=#181818;fontSize=12;fontColor=#000000;" value="Pornește automat luni la 04:00 (RB8)." vertex="1">
+          <mxGeometry height="40" width="230" x="1560" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="note_srv_l" edge="1" parent="1" source="note_srv" style="edgeStyle=none;html=1;dashed=1;endArrow=none;strokeColor=#181818;" target="o_srv" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
